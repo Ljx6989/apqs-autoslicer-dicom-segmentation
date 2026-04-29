@@ -1,0 +1,19 @@
+{
+  "dicom_root": "D:\\path\\to\\dicom_patients",
+  "output_root": "D:\\path\\to\\apqs_output",
+  "slicer_exe": "C:\\Program Files\\Slicer 5.8.1\\Slicer.exe",
+  "dcm2niix_exe": "dcm2niix",
+  "nnunet_raw": "D:\\nnunet_raw",
+  "nnunet_preprocessed": "D:\\nnunet_preprocessed",
+  "nnunet_results": "D:\\nnunet_results",
+  "nnunet_predict_exe": "nnUNetv2_predict",
+  "ct_model_fold": "D:\\models\\apqs_ct\\fold_0",
+  "mr_model_fold": "D:\\models\\apqs_mr\\fold_0",
+  "ct_dataset_json": "D:\\models\\apqs_ct\\dataset.json",
+  "mr_dataset_json": "D:\\models\\apqs_mr\\dataset.json",
+  "device": "cuda",
+  "modality_filter": "all",
+  "keep_tmp_dicom": false,
+  "keep_tmp_nnunet": false,
+  "keep_only_nrrd": true
+}

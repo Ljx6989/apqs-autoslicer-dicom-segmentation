@@ -1,0 +1,3 @@
+case_id,modality,segment,volume_cm3,surface_mm2,note
+APQS-DEMO-001,CT,label_1,123.45,6789.0,example only
+APQS-DEMO-001,CT,label_2,98.76,5432.1,example only

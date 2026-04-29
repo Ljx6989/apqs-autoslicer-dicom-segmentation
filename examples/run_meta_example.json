@@ -1,0 +1,16 @@
+{
+  "case_id": "APQS-DEMO-001",
+  "modality": "CT",
+  "series_uid_hash": "demo_hash",
+  "model_family": "nnU-Net v2 3d_fullres",
+  "model_fold": "fold_0",
+  "device": "cuda",
+  "started_at": "2026-04-30T10:00:00+08:00",
+  "finished_at": "2026-04-30T10:00:42+08:00",
+  "outputs": [
+    "image.nrrd",
+    "mask.seg.nrrd",
+    "segment_statistics.csv"
+  ],
+  "note": "Example metadata only. No patient data included."
+}
